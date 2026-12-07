@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://b92c.github.io" target="_blank">
+  <a href="https://b92c.dev" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-b92c.github.io-0071e3?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
   </a>
   <a href="https://www.linkedin.com/in/brayannbarbosa/" target="_blank">
