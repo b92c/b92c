@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://b92c.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-b92c.github.io-0071e3?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
+    <img src="https://img.shields.io/badge/b92c.dev-0071e3?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
   </a>
   <a href="https://www.linkedin.com/in/brayannbarbosa/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
